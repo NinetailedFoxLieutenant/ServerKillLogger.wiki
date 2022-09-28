@@ -1,6 +1,7 @@
 2022.9.26 업데이트(깃허브 업데이트 안됨)
-2022.96 Update (Not Github Uploaded File)
+2022.9.26 Update (Not Github Uploaded File)
 Config
+2022.09.28
 
 기본 화면 출력(죽인 사람) 메시지 (Normal Kill Message)
 (Name)=처치당한 사람의 코드네임(닉네임)
@@ -21,7 +22,9 @@ KillMessage:(Force)소속 (Class)인 (Name)을 사살하였습니다.
 KillMessage:(code):(Point)에서 (Class)로 확인됨 (Name)사살 확인
 (Ex. UnderTaker:저위험군 GR-18 지점에서 Class-D로 확인된 MR.Beast 사살을 확인했다.)
 
-기본 특무부대  네임코드 설정 Mobile Task Force Unit Name Setting
+특무부대  네임코드 설정
+(Mobile Task Force Unit Name Setting)
+
 Alpha - 9 "Last Hope"
 Delta - 5 "Front Runner"
 Epsilon - 11 "Nine Tailed Fox"
